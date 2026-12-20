@@ -1,0 +1,11 @@
+work/
+downloads/
+toolchain/
+build/
+prefix/
+symbols/
+*.apk
+*.so
+*.log
+local.properties
+.gradle/
